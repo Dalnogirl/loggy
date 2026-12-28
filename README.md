@@ -2,4 +2,4 @@
 
 Served by GitHub Pages at <https://dalnogirl.github.io/loggy/>.
 
-The app links to `/privacy/`, so this repository is never renamed and that page never moves.
+The app links to `/privacy/`, and App Store Connect names `/privacy/` and `/support/`, so this repository is never renamed and those pages never move.
